@@ -11,7 +11,7 @@
       nextEl: '.swiper-button-next',
       prevEl: '.swiper-button-prev',
     },
-    /*on: {
+    on: {
       init: function () {
           const videos = document.querySelectorAll('video');
           const activeIndex = this.realIndex;
@@ -37,7 +37,7 @@
         })
         activeVideo.play();
     },
-  },*/
+  },
   });
 
   //Swiper
