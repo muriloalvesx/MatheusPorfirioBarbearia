@@ -29,7 +29,7 @@
         const videos = document.querySelectorAll('video');
         const activeIndex = this.realIndex;
         const activeSlide = document.getElementsByClassName('swiper-slide')[activeIndex];
-        const activeVideo = activeSlide.getElementsByTagName('video')[0];
+        //const activeVideo = activeSlide.getElementsByTagName('video')[0];
         activeVideo.muted = true;
         Array.prototype.forEach.call(videos, function(video){
           video.pause();
