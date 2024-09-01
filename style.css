@@ -820,10 +820,6 @@ header i {
   --swiper-navigation-size: 55px
 }
 
-[class*="swiper-button-"]:hover{
-  background-color: #6e6df7;
-}
-
 .swiper-button-disable{
  display: none; 
 }
