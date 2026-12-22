@@ -996,3 +996,55 @@ header i {
     padding-bottom: 110px;
   }
 }
+
+/* NOSSA EQUIPE SEM FOTO */
+.equipe .swiper-wrapper > .about {
+  width: 100%;
+}
+
+.equipe-description {
+  max-width: 780px;
+  text-align: center;
+}
+
+.equipe-description h2,
+.equipe-description p {
+  margin-right: 0;
+}
+
+.equipe-description .button-contact-equipe {
+  margin-left: 0;
+}
+
+@media (max-width: 768px) {
+  .equipe-description p {
+    margin-right: 20px;
+  }
+}
+
+/* HOME - botao da tabela de precos */
+.hero .unidade {
+  padding-bottom: 24px;
+}
+
+.button-precos {
+  padding: 12px 28px;
+  margin-bottom: 34px;
+  border: 2px solid #d4af37;
+  border-radius: 4px;
+  color: #000;
+  background-color: #d4af37;
+  font-size: 18px;
+  font-weight: 600;
+  transition: background-color 0.3s, border-color 0.3s;
+}
+
+.button-precos i {
+  margin-right: 8px;
+  color: inherit;
+}
+
+.button-precos:hover {
+  background-color: #e6c65c;
+  border-color: #e6c65c;
+}
