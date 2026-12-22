@@ -620,7 +620,8 @@ header i {
     margin-left: 0;
   }
   .header-button {
-    display: none;
+    display: inline-block;
+    margin: 30px 0 34px;
   }
   .hero {
     min-height: 60vh;
@@ -822,4 +823,171 @@ header i {
 
 .swiper-button-disable{
  display: none; 
+}
+
+/* HOME - endereco das unidades */
+.hero .hero-apoio {
+  max-width: 640px;
+  margin: 24px 0 0;
+  line-height: 150%;
+}
+
+.unidade {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.unidade-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 320px;
+  text-align: center;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.unidade-item > span {
+  font-size: 14px;
+  line-height: 150%;
+}
+
+/* TOPO DAS UNIDADES */
+.header-unidade {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.header-unidade .header-logo img {
+  display: block;
+  width: 170px;
+  margin: -10px 0 -20px;
+}
+
+.hero-unidade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 14px 14px 34px;
+  color: var(--white-normal);
+}
+
+.hero-unidade h1 {
+  font-size: 38px;
+  margin-bottom: 14px;
+}
+
+.hero-unidade p {
+  line-height: 160%;
+}
+
+.hero-unidade .outra-unidade {
+  font-size: 14px;
+}
+
+.outra-unidade a,
+.footer-info a,
+.new-arrival-title a {
+  color: var(--white-normal);
+  text-decoration: underline;
+}
+
+/* CARDS DE PRECO CLICAVEIS */
+.haircuts {
+  align-items: stretch;
+}
+
+.haircut > a {
+  color: var(--black-normal);
+}
+
+.haircut > a img {
+  display: block;
+}
+
+.haircut-title {
+  flex: 1;
+  align-items: center;
+}
+
+.haircut-link {
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.haircut-link p {
+  text-align: left;
+}
+
+.haircut-link small {
+  font-size: 13px;
+}
+
+.haircut-link .preco {
+  color: var(--white-normal);
+  background-color: var(--red-normal);
+  padding: 8px 12px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.haircut-link:hover .preco {
+  background-color: var(--red-dark);
+}
+
+.services > .button-contact {
+  text-align: center;
+}
+
+/* CARROSSEL - setas na cor da marca */
+.swiper-btns {
+  --swiper-navigation-color: var(--red-normal);
+}
+
+/* RODAPE */
+.footer {
+  padding-left: 14px;
+  padding-right: 14px;
+  text-align: center;
+}
+
+.footer-info p {
+  line-height: 180%;
+}
+
+@media screen and (max-width: 768px) {
+  .hero .hero-apoio {
+    margin: -20px 0 0;
+  }
+  .unidade {
+    margin-top: 0;
+    padding: 20px 14px 34px;
+    align-items: center;
+    gap: 10px;
+  }
+  .header-unidade {
+    display: flex;
+  }
+  .header-unidade .header-logo img {
+    width: 130px;
+    height: 130px;
+    margin: -10px 0 -20px;
+  }
+  .hero-unidade h1 {
+    font-size: 28px;
+  }
+  .hero-unidade p {
+    font-size: 15px;
+  }
+  /* respiro para o botao flutuante de WhatsApp nao cobrir o rodape */
+  .footer {
+    padding-bottom: 110px;
+  }
 }
